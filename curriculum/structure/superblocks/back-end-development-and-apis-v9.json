@@ -66,6 +66,7 @@
           "comingSoon": true,
           "blocks": [
             "lecture-understanding-error-handling-and-health-checks",
+            "review-error-handling-in-express",
             "quiz-error-handling-in-express"
           ]
         },
